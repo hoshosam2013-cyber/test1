@@ -1,0 +1,17 @@
+{
+  "name": "image-fallback-retry",
+  "version": "0.2.0",
+  "description": "Load image fallbacks in order with bounded retries and cancellation.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.js",
+  "files": [
+    "index.js"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
